@@ -2349,7 +2349,6 @@ Stake Pulse Beat III,Stake Pulse/Beat III,Entropy,"flag=se,dottie,flaw,Sapec,fla
 Stake Pulse Beat III,Stake Pulse/Beat III,9INE,"raalz,kraghen,Flayy,rim3,b1elany",
 Stake Pulse Beat III,Stake Pulse/Beat III,Spirit White,"flag=ua,flag=ru,flag=ru,flag=ru,tokuzo",
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,ASTRAL Esports,"flag=lv,flag=ee,RaY5ive,gxx-,swiz",
-CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,ex-Butterfly,"ayano,Kurama,nitzie,Forester,TRAVIS",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' release their lineup. }} }}
 CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,walczaki,,
 CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,gothic,,
 CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,Nuclear TigeRES,"senka,flouzer,ayuki,tronic,Djon8",
@@ -2389,6 +2388,8 @@ CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,SAW Youngsters,"flag=pt,fla
 CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,Bebop,"faydett,iDISBALANCE,flag=ru,KENSi,Pipw",
 CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,ILLYRIANS,"ammar,BledarD,cerber,flag=xk,rosoneriii",
 CCT Europe 2026 Series #11,CCT/2026/Europe/Series 11,megoshort,"Twinkey,robiin,zen,jayzaR,siz",
+CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,Butterfly,"ayano,Kurama,nitzie,Forester,TRAVIS",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' disband. }} }}
+CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,Butterfly,"ayano,Kurama,nitzie,Forester,TRAVIS,status=sub",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' disband. }} }}
 PGL Major Singapore 2026,PGL/2026/Singapore,MOUZ,"torzsi,xertioN,Spinx,xelex,PR,played=false",
 PGL Major Singapore 2026,PGL/2026/Singapore,Team Vitality,"ZywOo,flameZ,mezii,ropz,played=false",
 PGL Major Singapore 2026,PGL/2026/Singapore,FURIA,"yuurih,KSCERATO,FalleN,molodoy,YEKINDAR",
@@ -2826,7 +2827,7 @@ CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,UNiTY esports,"M1key,KWERTZ
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,Nice Try,"flag=ua,flag=ua,Woro2k,fakerealityy,zogeN",
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,Phantom Esports,"Kylar,KEi,TMB,nicoodoz,Kunai",
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,FORZE Reload,"KusMe,HeCkBNk,YumsaN,Lack1,interz",
-CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,Butterfly,"ayano,Kurama,nitzie,Forester,TRAVIS",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' disband. }} }}
+CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,exButterfly,"ayano,Kurama,nitzie,Forester,TRAVIS",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' disband. }} }}
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,ASTRAL Esports<!--don't add anything yet-->,",,,,",
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,ex-RUSTEC,"Brilliance,youka,yiksrezo,Mokuj1n,flag=ru",
 CCT Europe 2026 Series #16,CCT/2026/Europe/Series 16,Hype Tech,"brutmonster,Cjoffo,Kind0,Dragon,VLDN",
@@ -2865,7 +2866,7 @@ CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,33,"executor,z1Nny,bluewh1t
 CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,Team ACES,"4X1s,link=Salazar (Russian player),karnez,topo-,MRcreed",
 CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,Aimclub (Romanian team),"zewts,ragga,mhN1,ADRON,XELLOW",
 CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,FORZE Reload,"KusMe,HeCkBNk,YumsaN,Lack1,interz",
-CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,Butterfly,"ayano,Kurama,nitzie,Forester,TRAVIS,status=sub",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' disband. }} }}
+CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,ex-Butterfly,"ayano,Kurama,nitzie,Forester,TRAVIS,status=sub",{{Notes |{{Notes|November 26th - '''[[Butterfly (Russian team)|Butterfly]]''' disband. }} }}
 CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,Hype Tech,"brutmonster,Cjoffo,Kind0,Dragon,VLDN",
 CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,BAKS Esports,"turbo,whisper,danistzz,Norwi,glowiing",
 CCT Europe 2026 Series #15,CCT/2026/Europe/Series 15,Lir,"bekker,sSen,anber,flag=dk,flag=dk",
@@ -3196,7 +3197,7 @@ DraculaN Season 7,DraculaN/Season 7,Insiders Esport,"flag=ro,flag=ro,flag=ro,fla
 DraculaN Season 7,DraculaN/Season 7,Leo Team,"leen,next1me,aimy,Tarkky,drac",
 DraculaN Season 7,DraculaN/Season 7,MOUZ NXT,"ay0k,Nikodeon,flag=fr,flag=cn,flag=lv",
 DraculaN Season 7,DraculaN/Season 7,Nexus Gaming,"s0und,fNk,Nexius,shield,flag=ro",
-DraculaN Season 7,DraculaN/Season 7,Sashi Esport,"Zyphon,Anlelele,Hatz,TjP,acoR",{{Notes |{{Notes|October 8th - '''[[Sashi Esport]]''' bench {{player|acoR|flag=dk}} and sign {{player|chelleos|flag=nz}} as his replacement. }} |{{Notes|October 10th - '''[[Sashi Esport]]''' part ways with {{player|chelleos|flag=nz}}. }} }}
+DraculaN Season 7,DraculaN/Season 7,Sashi Esport,"Zyphon,Anlelele,Hatz,TjP,acoR",{{Notes |{{Notes|October 8th - '''[[Sashi Esport]]''' sign {{player|chelleos|flag=nz}}. }} |{{Notes|October 10th - '''[[Sashi Esport]]''' part ways with {{player|chelleos|flag=nz}}. }} }}
 DraculaN Season 7,DraculaN/Season 7,SAW,"ewjerkz,NOPEEj,MUTiRiS,krazy,story",
 DraculaN Season 7,DraculaN/Season 7,WhiteBIT Team,"Psycho,Smash,s4ltovsk1yy,flag=ua,DemQQ",
 Logitech G Pro Series 2026,Logitech G Pro Series/2026,rare atom,,

@@ -27339,8 +27339,8 @@ CCT/2026/Europe/Series 15#13#2,CCT/2026/Europe/Series 15#13,2026-11-27,lir,drama
 CCT/2026/Europe/Series 15#14#1,CCT/2026/Europe/Series 15#14,2026-11-27,npg,xmeta,13,6,Cache,1,3,CCT Europe 2026 Series #15,b,False,2400663,t,2,11,1,5,CCT/2026/Europe/Series 15,Nordic Partners Gaming,XMETA
 CCT/2026/Europe/Series 15#14#2,CCT/2026/Europe/Series 15#14,2026-11-27,npg,xmeta,3,13,Mirage,2,3,CCT Europe 2026 Series #15,b,False,2400663,ct,3,0,4,9,CCT/2026/Europe/Series 15,Nordic Partners Gaming,XMETA
 CCT/2026/Europe/Series 15#14#3,CCT/2026/Europe/Series 15#14,2026-11-27,npg,xmeta,10,13,Ancient,3,3,CCT Europe 2026 Series #15,b,False,2400663,ct,7,3,8,5,CCT/2026/Europe/Series 15,Nordic Partners Gaming,XMETA
-CCT/2026/Europe/Series 15#15#1,CCT/2026/Europe/Series 15#15,2026-11-27,butterfly,maybe.ua,13,8,Mirage,1,3,CCT Europe 2026 Series #15,b,False,2400664,ct,9,4,5,3,CCT/2026/Europe/Series 15,Butterfly,MAYBE
-CCT/2026/Europe/Series 15#15#2,CCT/2026/Europe/Series 15#15,2026-11-27,butterfly,maybe.ua,13,8,Nuke,2,3,CCT Europe 2026 Series #15,b,False,2400664,t,8,5,7,1,CCT/2026/Europe/Series 15,Butterfly,MAYBE
+CCT/2026/Europe/Series 15#15#1,CCT/2026/Europe/Series 15#15,2026-11-27,ex-butterfly,maybe.ua,13,8,Mirage,1,3,CCT Europe 2026 Series #15,b,False,2400664,ct,9,4,5,3,CCT/2026/Europe/Series 15,ex-Butterfly,MAYBE
+CCT/2026/Europe/Series 15#15#2,CCT/2026/Europe/Series 15#15,2026-11-27,ex-butterfly,maybe.ua,13,8,Nuke,2,3,CCT Europe 2026 Series #15,b,False,2400664,t,8,5,7,1,CCT/2026/Europe/Series 15,ex-Butterfly,MAYBE
 CCT/2026/Europe/Series 16/Play-In#10#1,CCT/2026/Europe/Series 16/Play-In#10,2026-11-27,mnxt,masonic,14,16,Inferno,1,3,CCT/2026/Europe/Series 16,b,False,2400806,ct,6,6,6,6,CCT/2026/Europe/Series 16,MOUZ NXT,MASONIC
 CCT/2026/Europe/Series 16/Play-In#10#2,CCT/2026/Europe/Series 16/Play-In#10,2026-11-27,mnxt,masonic,13,11,Mirage,2,3,CCT/2026/Europe/Series 16,b,False,2400806,t,10,3,9,2,CCT/2026/Europe/Series 16,MOUZ NXT,MASONIC
 CCT/2026/Europe/Series 16/Play-In#10#3,CCT/2026/Europe/Series 16/Play-In#10,2026-11-27,mnxt,masonic,13,6,Nuke,3,3,CCT/2026/Europe/Series 16,b,False,2400806,ct,7,6,1,5,CCT/2026/Europe/Series 16,MOUZ NXT,MASONIC
@@ -27357,3 +27357,24 @@ PGL/2026/Singapore/Stage 1#31#3,PGL/2026/Singapore/Stage 1#31,2026-11-27,imp,wil
 PGL/2026/Singapore/Stage 1#32#1,PGL/2026/Singapore/Stage 1#32,2026-11-27,m80,100t,6,13,Dust2,1,3,PGL/2026/Singapore,s,True,2400581,ct,4,2,5,8,PGL/2026/Singapore,M80,100 Thieves
 PGL/2026/Singapore/Stage 1#32#2,PGL/2026/Singapore/Stage 1#32,2026-11-27,m80,100t,13,10,Inferno,2,3,PGL/2026/Singapore,s,True,2400581,t,6,7,5,5,PGL/2026/Singapore,M80,100 Thieves
 PGL/2026/Singapore/Stage 1#32#3,PGL/2026/Singapore/Stage 1#32,2026-11-27,m80,100t,5,13,Mirage,3,3,PGL/2026/Singapore,s,True,2400581,ct,5,0,6,7,PGL/2026/Singapore,M80,100 Thieves
+CCT/2026/Europe/Series 15#8#1,CCT/2026/Europe/Series 15#8,2026-11-28,forze reload,leo team,13,8,Cache,1,3,CCT Europe 2026 Series #15,b,False,2400665,t,5,8,4,4,CCT/2026/Europe/Series 15,FORZE Reload,Leo Team
+CCT/2026/Europe/Series 15#8#2,CCT/2026/Europe/Series 15#8,2026-11-28,forze reload,leo team,8,13,Nuke,2,3,CCT Europe 2026 Series #15,b,False,2400665,ct,7,1,8,5,CCT/2026/Europe/Series 15,FORZE Reload,Leo Team
+CCT/2026/Europe/Series 15#8#3,CCT/2026/Europe/Series 15#8,2026-11-28,forze reload,leo team,11,13,Ancient,3,3,CCT Europe 2026 Series #15,b,False,2400665,t,8,3,9,4,CCT/2026/Europe/Series 15,FORZE Reload,Leo Team
+CCT/2026/Europe/Series 15#9#1,CCT/2026/Europe/Series 15#9,2026-11-28,team aces,lunacy team,9,13,Dust2,1,3,CCT Europe 2026 Series #15,b,False,2400666,t,5,4,8,5,CCT/2026/Europe/Series 15,Team ACES,Lunacy Team
+CCT/2026/Europe/Series 15#9#2,CCT/2026/Europe/Series 15#9,2026-11-28,team aces,lunacy team,4,13,Mirage,2,3,CCT Europe 2026 Series #15,b,False,2400666,ct,4,0,5,8,CCT/2026/Europe/Series 15,Team ACES,Lunacy Team
+PGL/2026/Singapore/Stage 2#0#1,PGL/2026/Singapore/Stage 2#0,2026-11-28,fut,fq,13,10,Cache,1,1,PGL/2026/Singapore,s,True,2400582,ct,5,8,3,7,PGL/2026/Singapore,FUT Esports,FlyQuest
+PGL/2026/Singapore/Stage 2#1#1,PGL/2026/Singapore/Stage 2#1,2026-11-28,mongolz,lvg,13,9,Inferno,1,1,PGL/2026/Singapore,s,True,2400583,ct,7,6,4,5,PGL/2026/Singapore,The MongolZ,Lynn Vision Gaming
+PGL/2026/Singapore/Stage 2#10#1,PGL/2026/Singapore/Stage 2#10,2026-11-28,fut,100t,13,8,Cache,1,1,PGL/2026/Singapore,s,True,2400594,ct,5,8,1,7,PGL/2026/Singapore,FUT Esports,100 Thieves
+PGL/2026/Singapore/Stage 2#11#1,PGL/2026/Singapore/Stage 2#11,2026-11-28,navi,astralis,11,13,Ancient,1,1,PGL/2026/Singapore,s,True,2400596,ct,2,9,3,10,PGL/2026/Singapore,Natus Vincere,Astralis
+PGL/2026/Singapore/Stage 2#12#1,PGL/2026/Singapore/Stage 2#12,2026-11-28,nemiga,lvg,13,1,Ancient,1,1,PGL/2026/Singapore,s,True,2400591,ct,11,2,0,1,PGL/2026/Singapore,Nemiga Gaming,Lynn Vision Gaming
+PGL/2026/Singapore/Stage 2#13#1,PGL/2026/Singapore/Stage 2#13,2026-11-28,tl,ef,19,17,Anubis,1,1,PGL/2026/Singapore,s,True,2400593,t,7,5,7,5,PGL/2026/Singapore,Team Liquid,Eternal Fire
+PGL/2026/Singapore/Stage 2#14#1,PGL/2026/Singapore/Stage 2#14,2026-11-28,mibr,imp,16,14,Mirage,1,1,PGL/2026/Singapore,s,True,2400595,ct,5,7,5,7,PGL/2026/Singapore,MIBR,Imperial Esports
+PGL/2026/Singapore/Stage 2#15#1,PGL/2026/Singapore/Stage 2#15,2026-11-28,fq,parivision,16,14,Inferno,1,1,PGL/2026/Singapore,s,True,2400597,ct,7,5,7,5,PGL/2026/Singapore,FlyQuest,PARIVISION
+PGL/2026/Singapore/Stage 2#2#1,PGL/2026/Singapore/Stage 2#2,2026-11-28,nemiga,nip,7,13,Mirage,1,1,PGL/2026/Singapore,s,True,2400585,ct,4,3,5,8,PGL/2026/Singapore,Nemiga Gaming,Ninjas in Pyjamas
+PGL/2026/Singapore/Stage 2#3#1,PGL/2026/Singapore/Stage 2#3,2026-11-28,astralis,imp,13,9,Inferno,1,1,PGL/2026/Singapore,s,True,2400584,ct,9,4,6,3,PGL/2026/Singapore,Astralis,Imperial Esports
+PGL/2026/Singapore/Stage 2#4#1,PGL/2026/Singapore/Stage 2#4,2026-11-28,g2,tl,13,8,Mirage,1,1,PGL/2026/Singapore,s,True,2400586,ct,9,4,5,3,PGL/2026/Singapore,G2 Esports,Team Liquid
+PGL/2026/Singapore/Stage 2#5#1,PGL/2026/Singapore/Stage 2#5,2026-11-28,1win,ef,13,10,Cache,1,1,PGL/2026/Singapore,s,True,2400587,t,6,7,5,5,PGL/2026/Singapore,1w Team,Eternal Fire
+PGL/2026/Singapore/Stage 2#6#1,PGL/2026/Singapore/Stage 2#6,2026-11-28,navi,parivision,13,10,Ancient,1,1,PGL/2026/Singapore,s,True,2400588,ct,9,4,7,3,PGL/2026/Singapore,Natus Vincere,PARIVISION
+PGL/2026/Singapore/Stage 2#7#1,PGL/2026/Singapore/Stage 2#7,2026-11-28,mibr,100t,11,13,Cache,1,1,PGL/2026/Singapore,s,True,2400589,ct,4,7,5,8,PGL/2026/Singapore,MIBR,100 Thieves
+PGL/2026/Singapore/Stage 2#8#1,PGL/2026/Singapore/Stage 2#8,2026-11-28,g2,nip,13,10,Ancient,1,1,PGL/2026/Singapore,s,True,2400590,ct,8,5,6,4,PGL/2026/Singapore,G2 Esports,Ninjas in Pyjamas
+PGL/2026/Singapore/Stage 2#9#1,PGL/2026/Singapore/Stage 2#9,2026-11-28,1win,mongolz,13,10,Mirage,1,1,PGL/2026/Singapore,s,True,2400592,ct,8,5,6,4,PGL/2026/Singapore,1w Team,The MongolZ

@@ -1,22 +1,18 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
-CCT/2026/Europe/Series 16/Play-In#12,2026-11-28,"November 28, 2026 - 10:00 {{Abbr/CET",masonic,azuolas,3,CCT/2026/Europe/Series 16,b,False,2400810,CCT/2026/Europe/Series 16,MASONIC,Azuolas
-CCT/2026/Europe/Series 15#8,2026-11-28,"November 28, 2026 - 10:00 {{Abbr/CET",forze reload,leo team,3,CCT Europe 2026 Series #15,b,False,2400665,CCT/2026/Europe/Series 15,FORZE Reload,Leo Team
-PGL/2026/Singapore/Stage 2#0,2026-11-28,"November 28, 2026 - 12:00 {{Abbr/SGT",fut,fq,1,PGL/2026/Singapore,s,True,2400582,PGL/2026/Singapore,FUT Esports,FlyQuest
-PGL/2026/Singapore/Stage 2#1,2026-11-28,"November 28, 2026 - 12:00 {{Abbr/SGT",mongolz,lvg,1,PGL/2026/Singapore,s,True,2400583,PGL/2026/Singapore,The MongolZ,Lynn Vision Gaming
-CCT/2026/Europe/Series 16/Play-In#17,2026-11-28,"November 28, 2026 - 13:00 {{Abbr/CET",walczaki,megoshort,3,CCT/2026/Europe/Series 16,b,False,2400811,CCT/2026/Europe/Series 16,Walczaki,megoshort
-CCT/2026/Europe/Series 15#9,2026-11-28,"November 28, 2026 - 13:00 {{Abbr/CET",team aces,lunacy team,3,CCT Europe 2026 Series #15,b,False,2400666,CCT/2026/Europe/Series 15,Team ACES,Lunacy Team
-PGL/2026/Singapore/Stage 2#2,2026-11-28,"November 28, 2026 - 13:00 {{Abbr/SGT",nemiga,nip,1,PGL/2026/Singapore,s,True,2400585,PGL/2026/Singapore,Nemiga Gaming,Ninjas in Pyjamas
-PGL/2026/Singapore/Stage 2#3,2026-11-28,"November 28, 2026 - 13:00 {{Abbr/SGT",astralis,imp,1,PGL/2026/Singapore,s,True,2400584,PGL/2026/Singapore,Astralis,Imperial Esports
-PGL/2026/Singapore/Stage 2#4,2026-11-28,"November 28, 2026 - 14:00 {{Abbr/SGT",g2,tl,1,PGL/2026/Singapore,s,True,2400586,PGL/2026/Singapore,G2 Esports,Team Liquid
-PGL/2026/Singapore/Stage 2#5,2026-11-28,"November 28, 2026 - 14:00 {{Abbr/SGT",1win,ef,1,PGL/2026/Singapore,s,True,2400587,PGL/2026/Singapore,1w Team,Eternal Fire
-PGL/2026/Singapore/Stage 2#6,2026-11-28,"November 28, 2026 - 15:00 {{Abbr/SGT",navi,parivision,1,PGL/2026/Singapore,s,True,2400588,PGL/2026/Singapore,Natus Vincere,PARIVISION
-PGL/2026/Singapore/Stage 2#7,2026-11-28,"November 28, 2026 - 15:00 {{Abbr/SGT",mibr,100t,1,PGL/2026/Singapore,s,True,2400589,PGL/2026/Singapore,MIBR,100 Thieves
 CCT/2026/Europe/Series 16/Play-In#13,2026-11-28,"November 28, 2026 - 16:00 {{Abbr/CET",mnxt,honved,3,CCT/2026/Europe/Series 16,b,False,2400812,CCT/2026/Europe/Series 16,MOUZ NXT,Honvéd Esport
 CCT/2026/Europe/Series 15#10,2026-11-28,"November 28, 2026 - 16:00 {{Abbr/CET",hype tech,baks,3,CCT Europe 2026 Series #15,b,False,2400667,CCT/2026/Europe/Series 15,Hype Tech,BAKS Esports
 CCT/2026/Europe/Series 16/Play-In#18,2026-11-28,"November 28, 2026 - 19:00 {{Abbr/CET",maybe.ua,lunacy team,3,CCT/2026/Europe/Series 16,b,False,2400813,CCT/2026/Europe/Series 16,MAYBE,Lunacy Team
 CCT/2026/Europe/Series 15#11,2026-11-28,"November 28, 2026 - 19:00 {{Abbr/CET",aimclub.ro,spirit academy,3,CCT Europe 2026 Series #15,b,False,2400668,CCT/2026/Europe/Series 15,Aimclub,Team Spirit Academy
 CCT/2026/Europe/Series 16/Play-In#4,2026-11-29,"November 29, 2026 - 10:00 {{Abbr/CET",noir verse,saw youngsters,3,CCT/2026/Europe/Series 16,b,False,2400814,CCT/2026/Europe/Series 16,Noir Verse,SAW Youngsters
 CCT/2026/Europe/Series 16/Play-In#9,2026-11-29,"November 29, 2026 - 13:00 {{Abbr/CET",sokerorg,drama.rs,3,CCT/2026/Europe/Series 16,b,False,2400815,CCT/2026/Europe/Series 16,Sökerorg,Drama Esports
+PGL/2026/Singapore/Stage 2#18,2026-11-29,"November 29, 2026 - 14:00 {{Abbr/SGT",100t,nemiga,1,PGL/2026/Singapore,s,True,2400598,PGL/2026/Singapore,100 Thieves,Nemiga Gaming
+PGL/2026/Singapore/Stage 2#19,2026-11-29,"November 29, 2026 - 14:00 {{Abbr/SGT",nip,mibr,1,PGL/2026/Singapore,s,True,2400599,PGL/2026/Singapore,Ninjas in Pyjamas,MIBR
+PGL/2026/Singapore/Stage 2#20,2026-11-29,"November 29, 2026 - 15:00 {{Abbr/SGT",navi,tl,1,PGL/2026/Singapore,s,True,2400600,PGL/2026/Singapore,Natus Vincere,Team Liquid
+PGL/2026/Singapore/Stage 2#21,2026-11-29,"November 29, 2026 - 15:00 {{Abbr/SGT",mongolz,fq,1,PGL/2026/Singapore,s,True,2400601,PGL/2026/Singapore,The MongolZ,FlyQuest
+PGL/2026/Singapore/Stage 2#16,2026-11-29,"November 29, 2026 - 16:00 {{Abbr/SGT",g2,1win,3,PGL/2026/Singapore,s,True,2400602,PGL/2026/Singapore,G2 Esports,1w Team
+PGL/2026/Singapore/Stage 2#22,2026-11-29,"November 29, 2026 - 16:00 {{Abbr/SGT",ef,lvg,3,PGL/2026/Singapore,s,True,2400603,PGL/2026/Singapore,Eternal Fire,Lynn Vision Gaming
+PGL/2026/Singapore/Stage 2#17,2026-11-29,"November 29, 2026 - 18:30 {{Abbr/SGT",fut,astralis,3,PGL/2026/Singapore,s,True,2400604,PGL/2026/Singapore,FUT Esports,Astralis
+PGL/2026/Singapore/Stage 2#23,2026-11-29,"November 29, 2026 - 18:30 {{Abbr/SGT",imp,parivision,3,PGL/2026/Singapore,s,True,2400605,PGL/2026/Singapore,Imperial Esports,PARIVISION
 Journey/2026/Winter#1,2026-11-30,"November 30, 2026 - 12:00 {{Abbr/CET",apogee,alliance,3,Journey Winter 2026,b,True,2400702,Journey/2026/Winter,Betclic Apogee Esports,Alliance
 Journey/2026/Winter#5,2026-12-01,"December 1, 2026 - 12:00 {{Abbr/CET",b8,pure,3,Journey Winter 2026,b,True,2400706,Journey/2026/Winter,B8,PURE
 Journey/2026/Winter#6,2026-12-01,"December 1, 2026 - 12:00 {{Abbr/CET",sangal,iberian soul,3,Journey Winter 2026,b,True,2400707,Journey/2026/Winter,Sangal Esports,Iberian Soul
