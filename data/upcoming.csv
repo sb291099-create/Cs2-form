@@ -1,20 +1,4 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
-CCT/2026/Europe/Series 16#9,2026-12-04,"December 4, 2026 - 10:00 {{Abbr/CET",phantom esports,donstu,3,CCT Europe 2026 Series #16,b,False,2400834,CCT/2026/Europe/Series 16,Phantom Esports,DONSTU Esports
-Journey/2026/Winter#20,2026-12-04,"December 4, 2026 - 10:00 {{Abbr/CET",fnc,sangal,3,Journey Winter 2026,b,True,2400721,Journey/2026/Winter,Fnatic,Sangal Esports
-PGL/2026/Singapore/Stage 3#18,2026-12-04,"December 4, 2026 - 12:00 {{Abbr/SGT",g2,legacy,3,PGL/2026/Singapore,s,True,2400773,PGL/2026/Singapore,G2 Esports,Legacy
-PGL/2026/Singapore/Stage 3#19,2026-12-04,"December 4, 2026 - 12:00 {{Abbr/SGT",mouz,nemiga,3,PGL/2026/Singapore,s,True,2400772,PGL/2026/Singapore,MOUZ,Nemiga Gaming
-CCT/2026/Europe/Series 16#15,2026-12-04,"December 4, 2026 - 13:00 {{Abbr/CET",nice try,maybe.ua,3,CCT Europe 2026 Series #16,b,False,2400835,CCT/2026/Europe/Series 16,Nice Try,MAYBE
-Journey/2026/Winter#21,2026-12-04,"December 4, 2026 - 13:00 {{Abbr/CET",big,nexus,3,Journey Winter 2026,b,True,2400722,Journey/2026/Winter,BIG,Nexus Gaming
-PGL/2026/Singapore/Stage 3#20,2026-12-04,"December 4, 2026 - 14:30 {{Abbr/SGT",navi,vit,3,PGL/2026/Singapore,s,True,2400774,PGL/2026/Singapore,Natus Vincere,Team Vitality
-PGL/2026/Singapore/Stage 3#21,2026-12-04,"December 4, 2026 - 14:30 {{Abbr/SGT",falcons,nip,3,PGL/2026/Singapore,s,True,2400775,PGL/2026/Singapore,Team Falcons,Ninjas in Pyjamas
-ESL/Challenger League/Season 52/Europe/Cup 13#4,2026-12-04,"December 4, 2026 - 15:00 {{Abbr/CET",johnny speeds,saw youngsters,3,ESL/Challenger League/Season 52/Europe,b,False,2401051,ESL/Challenger League/Season 52/Europe,Johnny Speeds,SAW Youngsters
-ESL/Challenger League/Season 52/Europe/Cup 13#9,2026-12-04,"December 4, 2026 - 15:00 {{Abbr/CET",private,mnxt,3,ESL/Challenger League/Season 52/Europe,b,False,2401052,ESL/Challenger League/Season 52/Europe,PRIVATE,MOUZ NXT
-ESL/Challenger League/Season 52/Europe/Cup 13#14,2026-12-04,"December 4, 2026 - 15:00 {{Abbr/CET",infinite,g2 ares,3,ESL/Challenger League/Season 52/Europe,b,False,2401053,ESL/Challenger League/Season 52/Europe,INFINITE,G2 Ares
-ESL/Challenger League/Season 52/Europe/Cup 13#19,2026-12-04,"December 4, 2026 - 15:00 {{Abbr/CET",mellren,nice try,3,ESL/Challenger League/Season 52/Europe,b,False,,ESL/Challenger League/Season 52/Europe,mellren,Nice Try
-CCT/2026/Europe/Series 16#10,2026-12-04,"December 4, 2026 - 16:00 {{Abbr/CET",ex-butterfly,lunacy team,3,CCT Europe 2026 Series #16,b,False,2400836,CCT/2026/Europe/Series 16,ex-Butterfly,Lunacy Team
-Journey/2026/Winter#22,2026-12-04,"December 4, 2026 - 16:00 {{Abbr/CET",nv,saw,3,Journey Winter 2026,b,True,2400723,Journey/2026/Winter,ENVY,SAW
-PGL/2026/Singapore/Stage 3#16,2026-12-04,"December 4, 2026 - 17:00 {{Abbr/SGT",fut,spirit,3,PGL/2026/Singapore,s,True,2400776,PGL/2026/Singapore,FUT Esports,Team Spirit
-PGL/2026/Singapore/Stage 3#22,2026-12-04,"December 4, 2026 - 17:00 {{Abbr/SGT",astralis,betboom,3,PGL/2026/Singapore,s,True,2400777,PGL/2026/Singapore,Astralis,BetBoom Team
 ESL/Challenger League/Season 52/South America/Cup 4#8,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/BRT",sharks esports,procyon,3,ESL/Challenger League/Season 52/South America,b,False,2400962,ESL/Challenger League/Season 52/South America,DENDELE CS,Procyon Team
 ESL/Challenger League/Season 52/South America/Cup 4#9,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/BRT",shinden,barca,3,ESL/Challenger League/Season 52/South America,b,False,2400963,ESL/Challenger League/Season 52/South America,ShindeN,BARCA esports
 ESL/Challenger League/Season 52/South America/Cup 4#10,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/BRT",pain,galorys,3,ESL/Challenger League/Season 52/South America,b,False,2400964,ESL/Challenger League/Season 52/South America,paiN Gaming,Galorys
@@ -31,10 +15,12 @@ ESL/Challenger League/Season 52/South America/Cup 4#15,2026-12-04,"December 4, 2
 ESL/Challenger League/Season 52/South America/Cup 4#16,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/BRT",borracheiros,alka gaming,3,ESL Challenger League Season 52: South America - Cup #4,b,False,2400967,ESL/Challenger League/Season 52/South America/Cup 4,BORRACHEIROS,Alka Esports
 ESL/Challenger League/Season 52/South America/Cup 4#17,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/BRT",red canids academy,isurus,3,ESL Challenger League Season 52: South America - Cup #4,b,False,2400968,ESL/Challenger League/Season 52/South America/Cup 4,RED Canids Academy,Isurus
 ESL/Challenger League/Season 52/South America/Cup 4#18,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/BRT",low cortisol,meia noite,3,ESL Challenger League Season 52: South America - Cup #4,b,False,2400969,ESL/Challenger League/Season 52/South America/Cup 4,Low Cortisol,MEIA NOITE
-CCT/2026/Europe/Series 16#11,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/CET",hype tech,johnny speeds,3,CCT Europe 2026 Series #16,b,False,2400837,CCT/2026/Europe/Series 16,Hype Tech,Johnny Speeds
+ESL/Challenger League/Season 52/Europe/Cup 13#20,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/CET",magic,infinite,3,ESL/Challenger League/Season 52/Europe,b,False,2401055,ESL/Challenger League/Season 52/Europe,magic,INFINITE
+ESL/Challenger League/Season 52/Europe/Cup 13#21,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/CET",private,acend,3,ESL/Challenger League/Season 52/Europe,b,False,2401056,ESL/Challenger League/Season 52/Europe,PRIVATE,Acend
+ESL/Challenger League/Season 52/Europe/Cup 13#22,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/CET",tpudcatb tpu,johnny speeds,3,ESL/Challenger League/Season 52/Europe,b,False,2401057,ESL/Challenger League/Season 52/Europe,33,Johnny Speeds
+ESL/Challenger League/Season 52/Europe/Cup 13#23,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/CET",nice try,ic academy,3,ESL/Challenger League/Season 52/Europe,b,False,2401058,ESL/Challenger League/Season 52/Europe,Nice Try,IC Academy
 Journey/2026/Winter#23,2026-12-04,"December 4, 2026 - 19:00 {{Abbr/CET",b8,apogee,3,Journey Winter 2026,b,True,2400724,Journey/2026/Winter,B8,Betclic Apogee Esports
-PGL/2026/Singapore/Stage 3#17,2026-12-04,"December 4, 2026 - 19:30 {{Abbr/SGT",furia,1win,3,PGL/2026/Singapore,s,True,2400778,PGL/2026/Singapore,FURIA,1w Team
-PGL/2026/Singapore/Stage 3#23,2026-12-04,"December 4, 2026 - 19:30 {{Abbr/SGT",aurora,100t,3,PGL/2026/Singapore,s,True,2400779,PGL/2026/Singapore,Aurora Gaming,100 Thieves
+CCT/2026/Europe/Series 15#39,2026-12-04,"December 4, 2026 - 19:20 {{Abbr/CET",wbt,lunacy team,3,CCT Europe 2026 Series #15,b,False,2400689,CCT/2026/Europe/Series 15,WhiteBIT Team,Lunacy Team
 ESL/Challenger League/Season 52/North America/Cup 4#8,2026-12-04,"December 4, 2026 - 21:00 {{Abbr/EST",voca,detonate,3,ESL/Challenger League/Season 52/North America,b,False,2400992,ESL/Challenger League/Season 52/North America,Team Voca,DETONATE
 ESL/Challenger League/Season 52/North America/Cup 4#9,2026-12-04,"December 4, 2026 - 21:00 {{Abbr/EST",overtake sector,marsborne,3,ESL/Challenger League/Season 52/North America,b,False,2400993,ESL/Challenger League/Season 52/North America,Overtake Sector,Marsborne
 ESL/Challenger League/Season 52/North America/Cup 4#10,2026-12-04,"December 4, 2026 - 21:00 {{Abbr/EST",lag,regain,3,ESL/Challenger League/Season 52/North America,b,False,2400994,ESL/Challenger League/Season 52/North America,Life's A Game,regain
@@ -51,3 +37,15 @@ ESL/Challenger League/Season 52/North America/Cup 4#15,2026-12-04,"December 4, 2
 ESL/Challenger League/Season 52/North America/Cup 4#16,2026-12-04,"December 4, 2026 - 21:00 {{Abbr/EST",villainous,farmville,3,ESL Challenger League Season 52: North America - Cup #4,b,False,2400997,ESL/Challenger League/Season 52/North America/Cup 4,Villainous,FarmVille
 ESL/Challenger League/Season 52/North America/Cup 4#17,2026-12-04,"December 4, 2026 - 21:00 {{Abbr/EST",nutorious,kodex esports,3,ESL Challenger League Season 52: North America - Cup #4,b,False,2400998,ESL/Challenger League/Season 52/North America/Cup 4,NuTorious,KODEX Esports
 ESL/Challenger League/Season 52/North America/Cup 4#18,2026-12-04,"December 4, 2026 - 21:00 {{Abbr/EST",empire (american team),club 333,3,ESL Challenger League Season 52: North America - Cup #4,b,False,2400999,ESL/Challenger League/Season 52/North America/Cup 4,EMPIRE,Club 333
+CCT/2026/Europe/Series 15#36,2026-12-05,"December 5, 2026 - 10:00 {{Abbr/CET",genone,leo team,3,CCT Europe 2026 Series #15,b,False,2400690,CCT/2026/Europe/Series 15,GenOne,Leo Team
+Journey/2026/Winter#24,2026-12-05,"December 5, 2026 - 12:00 {{Abbr/CET",fnc,big,3,Journey Winter 2026,b,True,2400725,Journey/2026/Winter,Fnatic,BIG
+CCT/2026/Europe/Series 15#40,2026-12-05,"December 5, 2026 - 13:00 {{Abbr/CET",luntiki,forze reload,3,CCT Europe 2026 Series #15,b,False,2400691,CCT/2026/Europe/Series 15,LUNTIKI,FORZE Reload
+PGL/2026/Singapore/Stage 3#24,2026-12-05,"December 5, 2026 - 14:00 {{Abbr/SGT",nip,vit,3,PGL/2026/Singapore,s,True,2400780,PGL/2026/Singapore,Ninjas in Pyjamas,Team Vitality
+PGL/2026/Singapore/Stage 3#27,2026-12-05,"December 5, 2026 - 14:00 {{Abbr/SGT",nemiga,legacy,3,PGL/2026/Singapore,s,True,2400781,PGL/2026/Singapore,Nemiga Gaming,Legacy
+Journey/2026/Winter#25,2026-12-05,"December 5, 2026 - 15:00 {{Abbr/CET",saw,b8,3,Journey Winter 2026,b,True,2400726,Journey/2026/Winter,SAW,B8
+CCT/2026/Europe/Series 15#33,2026-12-05,"December 5, 2026 - 16:00 {{Abbr/CET",nuclear tigeres,maybe.ua,3,CCT Europe 2026 Series #15,b,False,2400692,CCT/2026/Europe/Series 15,Nuclear TigeRES,MAYBE
+PGL/2026/Singapore/Stage 3#25,2026-12-05,"December 5, 2026 - 16:30 {{Abbr/SGT",1win,mouz,3,PGL/2026/Singapore,s,True,2400782,PGL/2026/Singapore,1w Team,MOUZ
+PGL/2026/Singapore/Stage 3#28,2026-12-05,"December 5, 2026 - 16:30 {{Abbr/SGT",navi,betboom,3,PGL/2026/Singapore,s,True,2400783,PGL/2026/Singapore,Natus Vincere,BetBoom Team
+CCT/2026/Europe/Series 15#37,2026-12-05,"December 5, 2026 - 19:00 {{Abbr/CET",infinite,noir verse,3,CCT Europe 2026 Series #15,b,False,2400693,CCT/2026/Europe/Series 15,INFINITE,Noir Verse
+PGL/2026/Singapore/Stage 3#26,2026-12-05,"December 5, 2026 - 19:00 {{Abbr/SGT",g2,spirit,3,PGL/2026/Singapore,s,True,2400784,PGL/2026/Singapore,G2 Esports,Team Spirit
+PGL/2026/Singapore/Stage 3#29,2026-12-05,"December 5, 2026 - 19:00 {{Abbr/SGT",aurora,falcons,3,PGL/2026/Singapore,s,True,2400785,PGL/2026/Singapore,Aurora Gaming,Team Falcons
