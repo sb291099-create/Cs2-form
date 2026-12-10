@@ -1,15 +1,24 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
-ESL/Challenger League/Season 52/South America/Cup 4#28,2026-12-09,"December 9, 2026 - 19:00 {{Abbr/BRT",pain,sharks esports,3,ESL/Challenger League/Season 52/South America,b,False,2400982,ESL/Challenger League/Season 52/South America,paiN Gaming,DENDELE CS
-ESL/Challenger League/Season 52/South America/Cup 4#28,2026-12-09,"December 9, 2026 - 19:00 {{Abbr/BRT",pain,sharks esports,3,ESL Challenger League Season 52: South America - Cup #4,b,False,2400982,ESL/Challenger League/Season 52/South America/Cup 4,paiN Gaming,DENDELE CS
-ESL/Challenger League/Season 52/Europe/Cup 14#26,2026-12-09,"December 9, 2026 - 19:00 {{Abbr/CET",team nemesis,magic,3,ESL/Challenger League/Season 52/Europe,b,False,2401144,ESL/Challenger League/Season 52/Europe,Team Nemesis,magic
-ESL/Challenger League/Season 52/Europe/Cup 14#27,2026-12-09,"December 9, 2026 - 19:00 {{Abbr/CET",whitebit academy,tpudcatb tpu,3,ESL/Challenger League/Season 52/Europe,b,False,2401143,ESL/Challenger League/Season 52/Europe,WhiteBIT Academy,33
-CCT/2026/Europe/Series 16#32,2026-12-09,"December 9, 2026 - 19:30 {{Abbr/CET",ex-butterfly,leo team,3,CCT Europe 2026 Series #16,b,False,2400854,CCT/2026/Europe/Series 16,ex-Butterfly,Leo Team
-ESL/Challenger League/Season 52/North America/Cup 4#28,2026-12-09,"December 9, 2026 - 21:00 {{Abbr/EST",voca,marsborne,3,ESL/Challenger League/Season 52/North America,b,False,2401012,ESL/Challenger League/Season 52/North America,Team Voca,Marsborne
-ESL/Challenger League/Season 52/North America/Cup 4#28,2026-12-09,"December 9, 2026 - 21:00 {{Abbr/EST",voca,marsborne,3,ESL Challenger League Season 52: North America - Cup #4,b,False,2401012,ESL/Challenger League/Season 52/North America/Cup 4,Team Voca,Marsborne
-PGL/2026/Singapore/Playoffs#2,2026-12-10,"December 10, 2026 - 17:00 {{Abbr/SGT",g2,nip,3,PGL/2026/Singapore,s,True,2400789,PGL/2026/Singapore,G2 Esports,Ninjas in Pyjamas
+CCT/2026/Europe/Series 16#38,2026-12-10,"December 10, 2026 - 13:30 {{Abbr/CET",genone,ex-rustec,3,CCT Europe 2026 Series #16,b,False,2400856,CCT/2026/Europe/Series 16,GenOne,ex-RUSTEC
+CCT/2026/Europe/Series 16#33,2026-12-10,"December 10, 2026 - 16:00 {{Abbr/CET",nv,johnny speeds,3,CCT Europe 2026 Series #16,b,False,2400857,CCT/2026/Europe/Series 16,ENVY,Johnny Speeds
+ESL/Challenger League/Season 52/South America/Cup 4#29,2026-12-10,"December 10, 2026 - 19:00 {{Abbr/BRT",shinden,sharks esports,3,ESL/Challenger League/Season 52/South America,b,False,2400983,ESL/Challenger League/Season 52/South America,ShindeN,DENDELE CS
+ESL/Challenger League/Season 52/South America/Cup 4#29,2026-12-10,"December 10, 2026 - 19:00 {{Abbr/BRT",shinden,sharks esports,3,ESL Challenger League Season 52: South America - Cup #4,b,False,2400983,ESL/Challenger League/Season 52/South America/Cup 4,ShindeN,DENDELE CS
+CCT/2026/Europe/Series 16#37,2026-12-10,"December 10, 2026 - 19:00 {{Abbr/CET",apogee,ex-astral,3,CCT Europe 2026 Series #16,b,False,2400858,CCT/2026/Europe/Series 16,Betclic Apogee Esports,ex-ASTRAL Esports
 PGL/2026/Singapore/Playoffs#3,2026-12-10,"December 10, 2026 - 20:00 {{Abbr/SGT",navi,fut,3,PGL/2026/Singapore,s,True,2400790,PGL/2026/Singapore,Natus Vincere,FUT Esports
+ESL/Challenger League/Season 52/North America/Cup 4#29,2026-12-10,"December 10, 2026 - 21:00 {{Abbr/EST",lag,voca,3,ESL/Challenger League/Season 52/North America,b,False,2401013,ESL/Challenger League/Season 52/North America,Life's A Game,Team Voca
+ESL/Challenger League/Season 52/North America/Cup 4#29,2026-12-10,"December 10, 2026 - 21:00 {{Abbr/EST",lag,voca,3,ESL Challenger League Season 52: North America - Cup #4,b,False,2401013,ESL/Challenger League/Season 52/North America/Cup 4,Life's A Game,Team Voca
+CCT/2026/Europe/Series 16#39,2026-12-11,"December 11, 2026 - 10:00 {{Abbr/CET",nuclear tigeres,ex-butterfly,3,CCT Europe 2026 Series #16,b,False,2400859,CCT/2026/Europe/Series 16,Nuclear TigeRES,ex-Butterfly
+CCT/2026/Europe/Series 16#34,2026-12-11,"December 11, 2026 - 13:00 {{Abbr/CET",unity.sk,phantom esports,3,CCT Europe 2026 Series #16,b,False,2400860,CCT/2026/Europe/Series 16,UNiTY esports,Phantom Esports
+CCT/2026/Europe/Series 16#36,2026-12-11,"December 11, 2026 - 16:00 {{Abbr/CET",infinite,hype tech,3,CCT Europe 2026 Series #16,b,False,2400861,CCT/2026/Europe/Series 16,INFINITE,Hype Tech
 PGL/2026/Singapore/Playoffs#1,2026-12-11,"December 11, 2026 - 17:00 {{Abbr/SGT",1win,vit,3,PGL/2026/Singapore,s,True,2400791,PGL/2026/Singapore,1w Team,Team Vitality
+CCT/2026/Europe/Series 16#35,2026-12-11,"December 11, 2026 - 19:00 {{Abbr/CET",metizport,donstu,3,CCT Europe 2026 Series #16,b,False,2400862,CCT/2026/Europe/Series 16,Metizport,DONSTU Esports
 PGL/2026/Singapore/Playoffs#0,2026-12-11,"December 11, 2026 - 20:00 {{Abbr/SGT",furia,spirit,3,PGL/2026/Singapore,s,True,2400792,PGL/2026/Singapore,FURIA,Team Spirit
+DraculaN/Season 8#0,2026-12-15,"December 15, 2026",inner circle,illyrians,1,DraculaN Season 8,b,True,,DraculaN/Season 8,IC Esports,ILLYRIANS
+DraculaN/Season 8#1,2026-12-15,"December 15, 2026",heroic,pure,1,DraculaN Season 8,b,True,,DraculaN/Season 8,HEROIC,PURE
+DraculaN/Season 8#2,2026-12-15,"December 15, 2026",hotu,9ine,1,DraculaN Season 8,b,True,,DraculaN/Season 8,HOTU,9INE
+DraculaN/Season 8#7,2026-12-15,"December 15, 2026",nv,balkan outlaws,1,DraculaN Season 8,b,True,,DraculaN/Season 8,ENVY,Balkan Outlaws
+DraculaN/Season 8#8,2026-12-15,"December 15, 2026",ef,wopa,1,DraculaN Season 8,b,True,,DraculaN/Season 8,Eternal Fire,WOPA Esport
+DraculaN/Season 8#9,2026-12-15,"December 15, 2026",b8,hype tech,1,DraculaN Season 8,b,True,,DraculaN/Season 8,B8,Hype Tech
 Svenska Cupen/2026#0,2026-12-16,"December 16, 2026 - 10:00 {{Abbr/CET",alliance,coinstep,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,Alliance,Coinstep United
 Svenska Cupen/2026#1,2026-12-16,"December 16, 2026 - 10:00 {{Abbr/CET",sokerorg,kappa bar,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,Sökerorg,Kappa Bar
 Svenska Cupen/2026#5,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/CET",eyeballers,brandbergen shooters,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,EYEBALLERS,BRB SHOOTERS
