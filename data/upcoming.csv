@@ -1,10 +1,8 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
-CCT/2026/Europe/Series 16#44,2026-12-12,"December 12, 2026 - 10:00 {{Abbr/CET",nuclear tigeres,acend,3,CCT Europe 2026 Series #16,b,False,2400863,CCT/2026/Europe/Series 16,Nuclear TigeRES,Acend
-CCT/2026/Europe/Series 16#41,2026-12-12,"December 12, 2026 - 13:00 {{Abbr/CET",nv,unity.sk,3,CCT Europe 2026 Series #16,b,False,2400864,CCT/2026/Europe/Series 16,ENVY,UNiTY esports
-CCT/2026/Europe/Series 16#43,2026-12-12,"December 12, 2026 - 16:00 {{Abbr/CET",apogee,ex-rustec,3,CCT Europe 2026 Series #16,b,False,2400865,CCT/2026/Europe/Series 16,Betclic Apogee Esports,ex-RUSTEC
-PGL/2026/Singapore/Playoffs#5,2026-12-12,"December 12, 2026 - 17:00 {{Abbr/SGT",g2,navi,3,PGL/2026/Singapore,s,True,2400793,PGL/2026/Singapore,G2 Esports,Natus Vincere
-CCT/2026/Europe/Series 16#42,2026-12-12,"December 12, 2026 - 19:00 {{Abbr/CET",metizport,infinite,3,CCT Europe 2026 Series #16,b,False,2400866,CCT/2026/Europe/Series 16,Metizport,INFINITE
-PGL/2026/Singapore/Playoffs#4,2026-12-12,"December 12, 2026 - 20:00 {{Abbr/SGT",furia,1win,3,PGL/2026/Singapore,s,True,2400794,PGL/2026/Singapore,FURIA,1w Team
+CCT/2026/Europe/Series 16#46,2026-12-13,"December 13, 2026 - 12:00 {{Abbr/CET",ex-rustec,nuclear tigeres,3,CCT Europe 2026 Series #16,b,False,2400868,CCT/2026/Europe/Series 16,ex-RUSTEC,Nuclear TigeRES
+PGL/2026/Singapore/Playoffs#7,2026-12-13,"December 13, 2026 - 14:30 {{Abbr/SGT",1win,g2,3,PGL/2026/Singapore,s,True,2400795,PGL/2026/Singapore,1w Team,G2 Esports
+CCT/2026/Europe/Series 16#45,2026-12-13,"December 13, 2026 - 15:00 {{Abbr/CET",nv,infinite,3,CCT Europe 2026 Series #16,b,False,2400867,CCT/2026/Europe/Series 16,ENVY,INFINITE
+PGL/2026/Singapore/Playoffs#6,2026-12-13,"December 13, 2026 - 18:00 {{Abbr/SGT",furia,navi,5,PGL/2026/Singapore,s,True,2400796,PGL/2026/Singapore,FURIA,Natus Vincere
 DraculaN/Season 8#3,2026-12-15,"December 15, 2026 - 12:00 {{Abbr/EET",bbl,aimclub academy,1,DraculaN Season 8,b,True,2401161,DraculaN/Season 8,BBL Esports,Aimclub Academy
 DraculaN/Season 8#10,2026-12-15,"December 15, 2026 - 13:45 {{Abbr/EET",lg,monte,1,DraculaN Season 8,b,True,2401162,DraculaN/Season 8,Luminosity Gaming,Monte
 DraculaN/Season 8#4,2026-12-15,"December 15, 2026 - 15:30 {{Abbr/EET",aimclub academy,wbt,1,DraculaN Season 8,b,True,2401163,DraculaN/Season 8,Aimclub Academy,WhiteBIT Team
@@ -13,11 +11,36 @@ DraculaN/Season 8#5,2026-12-15,"December 15, 2026 - 19:00 {{Abbr/EET",bbl,wbt,1,
 DraculaN/Season 8#12,2026-12-15,"December 15, 2026 - 20:45 {{Abbr/EET",lg,infinite,1,DraculaN Season 8,b,True,2401166,DraculaN/Season 8,Luminosity Gaming,INFINITE
 Svenska Cupen/2026#0,2026-12-16,"December 16, 2026 - 10:00 {{Abbr/CET",alliance,coinstep,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,Alliance,Coinstep United
 Svenska Cupen/2026#1,2026-12-16,"December 16, 2026 - 10:00 {{Abbr/CET",sokerorg,kappa bar,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,Sökerorg,Kappa Bar
+Roman Imperium Cup/10#3,2026-12-16,"December 16, 2026 - 10:15 {{Abbr/WET",whitebit academy,zotix,1,Roman Imperium Cup X,b,True,2401208,Roman Imperium Cup/10,WhiteBIT Academy,ZOTIX
+Roman Imperium Cup/10#4,2026-12-16,"December 16, 2026 - 10:15 {{Abbr/WET",lazer cats,astral,1,Roman Imperium Cup X,b,True,2401209,Roman Imperium Cup/10,Lazer Cats,ASTRAL Esports
+Roman Imperium Cup/10#5,2026-12-16,"December 16, 2026 - 10:15 {{Abbr/WET",revenix,next (swedish team),1,Roman Imperium Cup X,b,True,2401210,Roman Imperium Cup/10,REVENIX,NEXT
+Roman Imperium Cup/10#6,2026-12-16,"December 16, 2026 - 11:30 {{Abbr/WET",whitebit academy,astral,1,Roman Imperium Cup X,b,True,2401211,Roman Imperium Cup/10,WhiteBIT Academy,ASTRAL Esports
+Roman Imperium Cup/10#7,2026-12-16,"December 16, 2026 - 11:30 {{Abbr/WET",lazer cats,next (swedish team),1,Roman Imperium Cup X,b,True,2401213,Roman Imperium Cup/10,Lazer Cats,NEXT
+Roman Imperium Cup/10#8,2026-12-16,"December 16, 2026 - 11:30 {{Abbr/WET",zotix,revenix,1,Roman Imperium Cup X,b,True,2401212,Roman Imperium Cup/10,ZOTIX,REVENIX
+Roman Imperium Cup/10#9,2026-12-16,"December 16, 2026 - 12:45 {{Abbr/WET",whitebit academy,revenix,1,Roman Imperium Cup X,b,True,2401214,Roman Imperium Cup/10,WhiteBIT Academy,REVENIX
+Roman Imperium Cup/10#10,2026-12-16,"December 16, 2026 - 12:45 {{Abbr/WET",lazer cats,zotix,1,Roman Imperium Cup X,b,True,2401215,Roman Imperium Cup/10,Lazer Cats,ZOTIX
+Roman Imperium Cup/10#11,2026-12-16,"December 16, 2026 - 12:45 {{Abbr/WET",astral,next (swedish team),1,Roman Imperium Cup X,b,True,2401216,Roman Imperium Cup/10,ASTRAL Esports,NEXT
 Svenska Cupen/2026#5,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/CET",eyeballers,brandbergen shooters,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,EYEBALLERS,BRB SHOOTERS
 Svenska Cupen/2026#6,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/CET",johnny speeds,lilmix,3,Svenska Cupen 2026,b,True,,Svenska Cupen/2026,Johnny Speeds,Lilmix
 DraculaN/Season 8#0,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/EET",inner circle,illyrians,1,DraculaN Season 8,b,True,2401167,DraculaN/Season 8,IC Esports,ILLYRIANS
 DraculaN/Season 8#1,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/EET",heroic,pure,1,DraculaN Season 8,b,True,2401168,DraculaN/Season 8,HEROIC,PURE
 DraculaN/Season 8#2,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/EET",hotu,9ine,1,DraculaN Season 8,b,True,2401169,DraculaN/Season 8,HOTU,9INE
+Roman Imperium Cup/10#12,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/WET",whitebit academy,lazer cats,1,Roman Imperium Cup X,b,True,2401217,Roman Imperium Cup/10,WhiteBIT Academy,Lazer Cats
+Roman Imperium Cup/10#13,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/WET",zotix,next (swedish team),1,Roman Imperium Cup X,b,True,2401219,Roman Imperium Cup/10,ZOTIX,NEXT
+Roman Imperium Cup/10#14,2026-12-16,"December 16, 2026 - 14:00 {{Abbr/WET",astral,revenix,1,Roman Imperium Cup X,b,True,2401218,Roman Imperium Cup/10,ASTRAL Esports,REVENIX
+Roman Imperium Cup/10#15,2026-12-16,"December 16, 2026 - 16:00 {{Abbr/WET",rbls,biga,1,Roman Imperium Cup X,b,True,2401220,Roman Imperium Cup/10,RBLS Gaming,BIG Academy
+Roman Imperium Cup/10#16,2026-12-16,"December 16, 2026 - 16:00 {{Abbr/WET",famalicao,semperfi,1,Roman Imperium Cup X,b,True,2401221,Roman Imperium Cup/10,FC Famalicão Esports,SemperFi Esports
+Roman Imperium Cup/10#17,2026-12-16,"December 16, 2026 - 17:15 {{Abbr/WET",rbls,semperfi,1,Roman Imperium Cup X,b,True,2401222,Roman Imperium Cup/10,RBLS Gaming,SemperFi Esports
+Roman Imperium Cup/10#18,2026-12-16,"December 16, 2026 - 17:15 {{Abbr/WET",abt,biga,1,Roman Imperium Cup X,b,True,2401223,Roman Imperium Cup/10,ABT Esports,BIG Academy
 DraculaN/Season 8#7,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",nv,balkan outlaws,1,DraculaN Season 8,b,True,2401171,DraculaN/Season 8,ENVY,Balkan Outlaws
 DraculaN/Season 8#8,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",ef,wopa,1,DraculaN Season 8,b,True,2401172,DraculaN/Season 8,Eternal Fire,WOPA Esport
 DraculaN/Season 8#9,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",b8,hype tech,1,DraculaN Season 8,b,True,2401173,DraculaN/Season 8,B8,Hype Tech
+Roman Imperium Cup/10#19,2026-12-16,"December 16, 2026 - 18:30 {{Abbr/WET",rbls,abt,1,Roman Imperium Cup X,b,True,2401224,Roman Imperium Cup/10,RBLS Gaming,ABT Esports
+Roman Imperium Cup/10#20,2026-12-16,"December 16, 2026 - 18:30 {{Abbr/WET",famalicao,biga,1,Roman Imperium Cup X,b,True,2401225,Roman Imperium Cup/10,FC Famalicão Esports,BIG Academy
+Roman Imperium Cup/10#21,2026-12-16,"December 16, 2026 - 19:45 {{Abbr/WET",famalicao,abt,1,Roman Imperium Cup X,b,True,2401226,Roman Imperium Cup/10,FC Famalicão Esports,ABT Esports
+Roman Imperium Cup/10#22,2026-12-16,"December 16, 2026 - 19:45 {{Abbr/WET",biga,semperfi,1,Roman Imperium Cup X,b,True,2401227,Roman Imperium Cup/10,BIG Academy,SemperFi Esports
+Roman Imperium Cup/10#23,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/WET",rbls,famalicao,1,Roman Imperium Cup X,b,True,2401228,Roman Imperium Cup/10,RBLS Gaming,FC Famalicão Esports
+Roman Imperium Cup/10#24,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/WET",abt,semperfi,1,Roman Imperium Cup X,b,True,2401229,Roman Imperium Cup/10,ABT Esports,SemperFi Esports
+Roman Imperium Cup/10#0,2026-12-16,"December 16, 2026 - 9:00 {{Abbr/WET",whitebit academy,next (swedish team),1,Roman Imperium Cup X,b,True,2401207,Roman Imperium Cup/10,WhiteBIT Academy,NEXT
+Roman Imperium Cup/10#1,2026-12-16,"December 16, 2026 - 9:00 {{Abbr/WET",lazer cats,revenix,1,Roman Imperium Cup X,b,True,2401205,Roman Imperium Cup/10,Lazer Cats,REVENIX
+Roman Imperium Cup/10#2,2026-12-16,"December 16, 2026 - 9:00 {{Abbr/WET",zotix,astral,1,Roman Imperium Cup X,b,True,2401206,Roman Imperium Cup/10,ZOTIX,ASTRAL Esports
