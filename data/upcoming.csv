@@ -1,8 +1,15 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
 CCT/2026/Europe/Series 16#46,2026-12-13,"December 13, 2026 - 12:00 {{Abbr/CET",ex-rustec,nuclear tigeres,3,CCT Europe 2026 Series #16,b,False,2400868,CCT/2026/Europe/Series 16,ex-RUSTEC,Nuclear TigeRES
-PGL/2026/Singapore/Playoffs#7,2026-12-13,"December 13, 2026 - 14:30 {{Abbr/SGT",1win,g2,3,PGL/2026/Singapore,s,True,2400795,PGL/2026/Singapore,1w Team,G2 Esports
 CCT/2026/Europe/Series 16#45,2026-12-13,"December 13, 2026 - 15:00 {{Abbr/CET",nv,infinite,3,CCT Europe 2026 Series #16,b,False,2400867,CCT/2026/Europe/Series 16,ENVY,INFINITE
-PGL/2026/Singapore/Playoffs#6,2026-12-13,"December 13, 2026 - 18:00 {{Abbr/SGT",furia,navi,5,PGL/2026/Singapore,s,True,2400796,PGL/2026/Singapore,FURIA,Natus Vincere
+PGL/2026/Singapore/Playoffs#6,2026-12-13,"December 13, 2026 - 18:45 {{Abbr/SGT",furia,navi,5,PGL/2026/Singapore,s,True,2400796,PGL/2026/Singapore,FURIA,Natus Vincere
+ESL/Challenger League/Season 52/Europe#0,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",fnc,velqor,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,Fnatic,VELQOR
+ESL/Challenger League/Season 52/Europe#1,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",xmeta,wraith pcific,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,XMETA,WRAITH PCIFIC
+ESL/Challenger League/Season 52/Europe#2,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",basement boys,mnxt,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,BASEMENT BOYS,MOUZ NXT
+ESL/Challenger League/Season 52/Europe#3,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",fire flux,metizport,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,Fire Flux Esports,Metizport
+ESL/Challenger League/Season 52/Europe#4,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",team nemesis,sokerorg,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,Team Nemesis,Sökerorg
+ESL/Challenger League/Season 52/Europe#5,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",noir verse,ic academy,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,Noir Verse,IC Academy
+ESL/Challenger League/Season 52/Europe#6,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",whitebit academy,spectre esports,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,WhiteBIT Academy,Spectre Esports
+ESL/Challenger League/Season 52/Europe#7,2026-12-14,"December 14, 2026 - 15:00 {{Abbr/CET",young tigeres,magic,3,ESL Challenger League Season 52: Europe,b,False,,ESL/Challenger League/Season 52/Europe,Young TigeRES,magic
 DraculaN/Season 8#3,2026-12-15,"December 15, 2026 - 12:00 {{Abbr/EET",bbl,aimclub academy,1,DraculaN Season 8,b,True,2401161,DraculaN/Season 8,BBL Esports,Aimclub Academy
 DraculaN/Season 8#10,2026-12-15,"December 15, 2026 - 13:45 {{Abbr/EET",lg,monte,1,DraculaN Season 8,b,True,2401162,DraculaN/Season 8,Luminosity Gaming,Monte
 DraculaN/Season 8#4,2026-12-15,"December 15, 2026 - 15:30 {{Abbr/EET",aimclub academy,wbt,1,DraculaN Season 8,b,True,2401163,DraculaN/Season 8,Aimclub Academy,WhiteBIT Team
@@ -39,8 +46,10 @@ Roman Imperium Cup/10#19,2026-12-16,"December 16, 2026 - 18:30 {{Abbr/WET",rbls,
 Roman Imperium Cup/10#20,2026-12-16,"December 16, 2026 - 18:30 {{Abbr/WET",famalicao,biga,1,Roman Imperium Cup X,b,True,2401225,Roman Imperium Cup/10,FC Famalicão Esports,BIG Academy
 Roman Imperium Cup/10#21,2026-12-16,"December 16, 2026 - 19:45 {{Abbr/WET",famalicao,abt,1,Roman Imperium Cup X,b,True,2401226,Roman Imperium Cup/10,FC Famalicão Esports,ABT Esports
 Roman Imperium Cup/10#22,2026-12-16,"December 16, 2026 - 19:45 {{Abbr/WET",biga,semperfi,1,Roman Imperium Cup X,b,True,2401227,Roman Imperium Cup/10,BIG Academy,SemperFi Esports
+ESL/Challenger League/Season 52/North America#0,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/EST",voca,chicken coop,3,ESL Challenger League Season 52: North America,b,False,2401335,ESL/Challenger League/Season 52/North America,Team Voca,Chicken Coop Esports
 Roman Imperium Cup/10#23,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/WET",rbls,famalicao,1,Roman Imperium Cup X,b,True,2401228,Roman Imperium Cup/10,RBLS Gaming,FC Famalicão Esports
 Roman Imperium Cup/10#24,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/WET",abt,semperfi,1,Roman Imperium Cup X,b,True,2401229,Roman Imperium Cup/10,ABT Esports,SemperFi Esports
 Roman Imperium Cup/10#0,2026-12-16,"December 16, 2026 - 9:00 {{Abbr/WET",whitebit academy,next (swedish team),1,Roman Imperium Cup X,b,True,2401207,Roman Imperium Cup/10,WhiteBIT Academy,NEXT
 Roman Imperium Cup/10#1,2026-12-16,"December 16, 2026 - 9:00 {{Abbr/WET",lazer cats,revenix,1,Roman Imperium Cup X,b,True,2401205,Roman Imperium Cup/10,Lazer Cats,REVENIX
 Roman Imperium Cup/10#2,2026-12-16,"December 16, 2026 - 9:00 {{Abbr/WET",zotix,astral,1,Roman Imperium Cup X,b,True,2401206,Roman Imperium Cup/10,ZOTIX,ASTRAL Esports
+ESL/Challenger League/Season 52/North America#1,2026-12-17,"December 17, 2026 - 21:00 {{Abbr/EST",marsborne,lag,3,ESL Challenger League Season 52: North America,b,False,2401336,ESL/Challenger League/Season 52/North America,Marsborne,Life's A Game
