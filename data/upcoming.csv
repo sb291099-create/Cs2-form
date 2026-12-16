@@ -1,18 +1,6 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
-ESL/Challenger League/Season 52/Europe#12,2026-12-16,"December 16, 2026 - 15:00 {{Abbr/CET",fnc,metizport,3,ESL Challenger League Season 52: Europe,b,False,2401319,ESL/Challenger League/Season 52/Europe,Fnatic,Metizport
-ESL/Challenger League/Season 52/Europe#13,2026-12-16,"December 16, 2026 - 15:00 {{Abbr/CET",team nemesis,magic,3,ESL Challenger League Season 52: Europe,b,False,2401320,ESL/Challenger League/Season 52/Europe,Team Nemesis,magic
-ESL/Challenger League/Season 52/Europe#24,2026-12-16,"December 16, 2026 - 15:00 {{Abbr/CET",sokerorg,wraith pcific,3,ESL Challenger League Season 52: Europe,b,False,2401322,ESL/Challenger League/Season 52/Europe,Sökerorg,WRAITH PCIFIC
-Svenska Cupen/2026#2,2026-12-16,"December 16, 2026 - 17:00 {{Abbr/CET",alliance,kappa bar,3,Svenska Cupen 2026,b,True,2401289,Svenska Cupen/2026,Alliance,Kappa Bar
-DraculaN/Season 8#7,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",nv,balkan outlaws,3,DraculaN Season 8,b,True,2401171,DraculaN/Season 8,ENVY,Balkan Outlaws
-DraculaN/Season 8#8,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",ef,wopa,3,DraculaN Season 8,b,True,2401172,DraculaN/Season 8,Eternal Fire,WOPA Esport
-DraculaN/Season 8#9,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",b8,hype tech,3,DraculaN Season 8,b,True,2401173,DraculaN/Season 8,B8,Hype Tech
-DraculaN/Season 8#13,2026-12-16,"December 16, 2026 - 17:30 {{Abbr/EET",monte,infinite,3,DraculaN Season 8,b,True,2401174,DraculaN/Season 8,Monte,INFINITE
 ESL/Challenger League/Season 52/South America#0,2026-12-16,"December 16, 2026 - 19:00 {{Abbr/BRT",sharks esports,turma do pagode,3,ESL Challenger League Season 52: South America,b,False,2401338,ESL/Challenger League/Season 52/South America,DENDELE CS,Turma do Pagode
-Svenska Cupen/2026#7,2026-12-16,"December 16, 2026 - 20:00 {{Abbr/CET",eyeballers,johnny speeds,3,Svenska Cupen 2026,b,True,2401290,Svenska Cupen/2026,EYEBALLERS,Johnny Speeds
-DraculaN/Season 8#14,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/EET",inner circle,pure,3,DraculaN Season 8,b,True,2401175,DraculaN/Season 8,IC Esports,PURE
-DraculaN/Season 8#15,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/EET",wbt,hotu,3,DraculaN Season 8,b,True,2401176,DraculaN/Season 8,WhiteBIT Team,HOTU
-DraculaN/Season 8#18,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/EET",heroic,illyrians,3,DraculaN Season 8,b,True,2401177,DraculaN/Season 8,HEROIC,ILLYRIANS
-DraculaN/Season 8#19,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/EET",9ine,bbl,3,DraculaN Season 8,b,True,2401178,DraculaN/Season 8,9INE,BBL Esports
+ESL/Challenger League/Season 52/Europe#26,2026-12-16,"December 16, 2026 - 19:00 {{Abbr/CET",team nemesis,sokerorg,3,ESL Challenger League Season 52: Europe,b,False,2401324,ESL/Challenger League/Season 52/Europe,Team Nemesis,Sökerorg
 ESL/Challenger League/Season 52/North America#0,2026-12-16,"December 16, 2026 - 21:00 {{Abbr/EST",voca,chicken coop,3,ESL Challenger League Season 52: North America,b,False,2401335,ESL/Challenger League/Season 52/North America,Team Voca,Chicken Coop Esports
 Svenska Cupen/2026#3,2026-12-17,"December 17, 2026 - 10:00 {{Abbr/CET",coinstep,sokerorg,3,Svenska Cupen 2026,b,True,2401291,Svenska Cupen/2026,Coinstep United,Sökerorg
 IESF/World Esports Championship/2026/Female#12,2026-12-17,"December 17, 2026 - 10:00 {{Abbr/WIB",indonesia,morocco,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Indonesia,Team Morocco
@@ -27,11 +15,20 @@ EXTREMESLAND/2026#6,2026-12-17,"December 17, 2026 - 13:00 {{Abbr/CST",nora gamin
 IESF/World Esports Championship/2026#9,2026-12-17,"December 17, 2026 - 13:00 {{Abbr/WIB",indonesia,usa,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Indonesia,Team United States
 IESF/World Esports Championship/2026#10,2026-12-17,"December 17, 2026 - 13:00 {{Abbr/WIB",iraq,egypt,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Iraq,Team Egypt
 IESF/World Esports Championship/2026#11,2026-12-17,"December 17, 2026 - 13:00 {{Abbr/WIB",lithuania,kazakhstan,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Lithuania,Team Kazakhstan
+DraculaN/Season 8#16,2026-12-17,"December 17, 2026 - 14:00 {{Abbr/EET",nv,ef,3,DraculaN Season 8,b,True,2401179,DraculaN/Season 8,ENVY,Eternal Fire
+DraculaN/Season 8#17,2026-12-17,"December 17, 2026 - 14:00 {{Abbr/EET",monte,b8,3,DraculaN Season 8,b,True,2401180,DraculaN/Season 8,Monte,B8
+DraculaN/Season 8#20,2026-12-17,"December 17, 2026 - 14:00 {{Abbr/EET",wopa,balkan outlaws,3,DraculaN Season 8,b,True,2401181,DraculaN/Season 8,WOPA Esport,Balkan Outlaws
+DraculaN/Season 8#21,2026-12-17,"December 17, 2026 - 14:00 {{Abbr/EET",hype tech,lg,3,DraculaN Season 8,b,True,2401182,DraculaN/Season 8,Hype Tech,Luminosity Gaming
 IESF/World Esports Championship/2026#24,2026-12-17,"December 17, 2026 - 14:30 {{Abbr/WIB",romania,argentina,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Romania,Team Argentina
 IESF/World Esports Championship/2026#25,2026-12-17,"December 17, 2026 - 14:30 {{Abbr/WIB",australia,team south africa (female team),1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Australia,Team South Africa
 IESF/World Esports Championship/2026#26,2026-12-17,"December 17, 2026 - 14:30 {{Abbr/WIB",mongolia,iran,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Mongolia,Team Iran
+ESL/Challenger League/Season 52/Europe#14,2026-12-17,"December 17, 2026 - 15:00 {{Abbr/CET",fnc,magic,3,ESL Challenger League Season 52: Europe,b,False,2401325,ESL/Challenger League/Season 52/Europe,Fnatic,magic
+DraculaN/Season 8#29,2026-12-17,"December 17, 2026 - 17:30 {{Abbr/EET",pure,hotu,3,DraculaN Season 8,b,True,2401183,DraculaN/Season 8,PURE,HOTU
+DraculaN/Season 8#31,2026-12-17,"December 17, 2026 - 17:30 {{Abbr/EET",illyrians,9ine,3,DraculaN Season 8,b,True,2401185,DraculaN/Season 8,ILLYRIANS,9INE
 ESL/Challenger League/Season 52/Asia-Pacific#4,2026-12-17,"December 17, 2026 - 18:00 {{Abbr/SGT",nexvoid,tyloo,3,ESL Challenger League Season 52: Asia-Pacific,b,False,2401333,ESL/Challenger League/Season 52/Asia-Pacific,NEXVOID,TYLOO
 ESL/Challenger League/Season 52/South America#1,2026-12-17,"December 17, 2026 - 19:00 {{Abbr/BRT",barca,imp,3,ESL Challenger League Season 52: South America,b,False,2401339,ESL/Challenger League/Season 52/South America,BARCA esports,Imperial Esports
+DraculaN/Season 8#22,2026-12-17,"December 17, 2026 - 21:00 {{Abbr/EET",inner circle,wbt,3,DraculaN Season 8,b,True,2401187,DraculaN/Season 8,IC Esports,WhiteBIT Team
+DraculaN/Season 8#24,2026-12-17,"December 17, 2026 - 21:00 {{Abbr/EET",heroic,bbl,3,DraculaN Season 8,b,True,2401189,DraculaN/Season 8,HEROIC,BBL Esports
 ESL/Challenger League/Season 52/North America#1,2026-12-17,"December 17, 2026 - 21:00 {{Abbr/EST",marsborne,lag,3,ESL Challenger League Season 52: North America,b,False,2401336,ESL/Challenger League/Season 52/North America,Marsborne,Life's A Game
 IESF/World Esports Championship/2026#12,2026-12-18,"December 18, 2026 - 10:00 {{Abbr/WIB",indonesia,egypt,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Indonesia,Team Egypt
 IESF/World Esports Championship/2026#13,2026-12-18,"December 18, 2026 - 10:00 {{Abbr/WIB",lithuania,usa,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Lithuania,Team United States
