@@ -1,16 +1,14 @@
 match_key,date,time,team1_id,team2_id,bestof,event,tier,lan,hltv,page,team1,team2
-IESF/World Esports Championship/2026#12,2026-12-18,"December 18, 2026 - 10:00 {{Abbr/WIB",indonesia,egypt,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Indonesia,Team Egypt
 IESF/World Esports Championship/2026#13,2026-12-18,"December 18, 2026 - 10:00 {{Abbr/WIB",lithuania,usa,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Lithuania,Team United States
-IESF/World Esports Championship/2026#14,2026-12-18,"December 18, 2026 - 10:00 {{Abbr/WIB",kazakhstan,iraq,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Kazakhstan,Team Iraq
-IESF/World Esports Championship/2026#27,2026-12-18,"December 18, 2026 - 11:30 {{Abbr/WIB",romania,team south africa (female team),1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Romania,Team South Africa
-IESF/World Esports Championship/2026#28,2026-12-18,"December 18, 2026 - 11:30 {{Abbr/WIB",mongolia,argentina,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Mongolia,Team Argentina
-IESF/World Esports Championship/2026#29,2026-12-18,"December 18, 2026 - 11:30 {{Abbr/WIB",iran,australia,1,IESF World Esports Championship 2026,b,True,,IESF/World Esports Championship/2026,Team Iran,Team Australia
-EXTREMESLAND/2026#10,2026-12-18,"December 18, 2026 - 12:00 {{Abbr/CST",fq,stallions,1,eXTREMESLAND 2026,b,True,2401367,EXTREMESLAND/2026,FlyQuest,Stallions
 EXTREMESLAND/2026#11,2026-12-18,"December 18, 2026 - 13:00 {{Abbr/CST",chinggis warriors,tyloo,1,eXTREMESLAND 2026,b,True,2401368,EXTREMESLAND/2026,Chinggis Warriors,TYLOO
 DraculaN/Season 8#33,2026-12-18,"December 18, 2026 - 14:00 {{Abbr/EET",lg,hotu,3,DraculaN Season 8,b,True,2401191,DraculaN/Season 8,Luminosity Gaming,HOTU
 DraculaN/Season 8#34,2026-12-18,"December 18, 2026 - 14:00 {{Abbr/EET",bbl,monte,3,DraculaN Season 8,b,True,2401192,DraculaN/Season 8,BBL Esports,Monte
 DraculaN/Season 8#35,2026-12-18,"December 18, 2026 - 14:00 {{Abbr/EET",nv,9ine,3,DraculaN Season 8,b,True,2401193,DraculaN/Season 8,ENVY,9INE
 DraculaN/Season 8#36,2026-12-18,"December 18, 2026 - 14:00 {{Abbr/EET",wbt,hype tech,3,DraculaN Season 8,b,True,2401194,DraculaN/Season 8,WhiteBIT Team,Hype Tech
+IESF/World Esports Championship/2026#30,2026-12-18,"December 18, 2026 - 14:45 {{Abbr/WIB",kazakhstan.omega,argentina,3,IESF World Esports Championship 2026,b,True,2401341/kazakhstan-vs-argentina-iesf-world-championship-2026,IESF/World Esports Championship/2026,Team Kazakhstan,Team Argentina
+IESF/World Esports Championship/2026#31,2026-12-18,"December 18, 2026 - 14:45 {{Abbr/WIB",mongolia,iraq,3,IESF World Esports Championship 2026,b,True,2401342/mongolia-vs-iraq-iesf-world-championship-2026,IESF/World Esports Championship/2026,Team Mongolia,Team Iraq
+IESF/World Esports Championship/2026#32,2026-12-18,"December 18, 2026 - 17:00 {{Abbr/WIB",lithuania,iran,3,IESF World Esports Championship 2026,b,True,2401343/lithuania-vs-iran-iesf-world-championship-2026,IESF/World Esports Championship/2026,Team Lithuania,Team Iran
+IESF/World Esports Championship/2026#33,2026-12-18,"December 18, 2026 - 17:00 {{Abbr/WIB",romania,indonesia,3,IESF World Esports Championship 2026,b,True,2401344/romania-vs-indonesia-iesf-world-championship-2026,IESF/World Esports Championship/2026,Team Romania,Team Indonesia
 Svenska Cupen/2026#11,2026-12-18,"December 18, 2026 - 17:30 {{Abbr/CET",kappa bar,johnny speeds,3,Svenska Cupen 2026,b,True,2401295,Svenska Cupen/2026,Kappa Bar,Johnny Speeds
 DraculaN/Season 8#26,2026-12-18,"December 18, 2026 - 17:30 {{Abbr/EET",inner circle,b8,3,DraculaN Season 8,b,True,2401195,DraculaN/Season 8,IC Esports,B8
 DraculaN/Season 8#27,2026-12-18,"December 18, 2026 - 17:30 {{Abbr/EET",heroic,wopa,3,DraculaN Season 8,b,True,2401196,DraculaN/Season 8,HEROIC,WOPA Esport
