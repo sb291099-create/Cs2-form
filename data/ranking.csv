@@ -1,19 +1,19 @@
 rank,team,points
 1,FURIA,1000
-2,MOUZ,575
-3,Spirit,520
-4,Vitality,493
-5,Natus Vincere,462
-6,G2,306
+2,MOUZ,574
+3,Vitality,490
+4,Natus Vincere,461
+5,Spirit,437
+6,G2,305
 7,FUT,299
-8,Aurora,299
+8,Aurora,298
 9,BETBOOM,284
 10,1win,281
-11,The MongolZ,215
-12,Nemiga,206
-13,Falcons,205
-14,Ninjas in Pyjamas,166
-15,PARIVISION,136
+11,The MongolZ,214
+12,Falcons,203
+13,Nemiga,179
+14,Ninjas in Pyjamas,167
+15,PARIVISION,135
 16,Legacy,112
 17,Liquid,109
 18,MIBR,80
@@ -21,33 +21,33 @@ rank,team,points
 20,Eternal Fire,70
 21,B8,69
 22,HEROIC,65
-23,Astralis,65
-24,FaZe,62
-25,9z,59
-26,BIG,59
-27,fnatic,56
-28,HOTU,55
-29,FlyQuest,50
-30,GamerLegion,48
-31,magic,47
-32,TYLOO,45
-33,Luminosity,43
-34,Envy,43
-35,M80,43
-36,DENDELE,40
+23,FaZe,61
+24,BIG,59
+25,fnatic,56
+26,HOTU,55
+27,FlyQuest,50
+28,9z,49
+29,GamerLegion,48
+30,magic,47
+31,Luminosity,43
+32,M80,42
+33,Envy,42
+34,TYLOO,41
+35,DENDELE,40
+36,Astralis,36
 37,SINNERS,34
 38,Imperial,33
-39,Lynn Vision,30
+39,Lynn Vision,32
 40,Sangal,30
 41,Inner Circle,29
-42,NRG,29
+42,NRG,28
 43,Wildcard,26
 44,BBL,26
 45,SAW,26
-46,JiJieHao,25
-47,STATE,25
-48,BC.Game,24
-49,Nexus,24
+46,STATE,25
+47,BC.Game,24
+48,Nexus,24
+49,JiJieHao,22
 50,WBT,22
 51,PRIVATE,22
 52,K27,18
@@ -58,13 +58,13 @@ rank,team,points
 57,WBT Academy,15
 58,Chinggis Warriors,15
 59,Betclic,14
-60,Nemesis,14
+60,Nemesis,13
 61,Metizport,13
 62,Virtus.pro,12
-63,Hype Tech,12
-64,BESTIA,12
-65,BASEMENT BOYS,11
-66,33,11
+63,LUNTIKI,12
+64,Hype Tech,12
+65,BESTIA,12
+66,BASEMENT BOYS,11
 67,100RA,10
 68,BARCA,9
 69,Nuclear TigeRES,9
@@ -72,153 +72,154 @@ rank,team,points
 71,Black Phoenix,9
 72,FORZE Reload,9
 73,FOKUS,9
-74,LUNTIKI,9
-75,Phantom,8
-76,BIG Academy,8
-77,PCIFIC,8
-78,Famalicão,8
-79,Enjoy,8
+74,Phantom,8
+75,BIG Academy,8
+76,PCIFIC,8
+77,Famalicão,8
+78,Enjoy,8
+79,Y27,7
 80,Galorys,7
 81,Inner Circle Academy,7
 82,EYEBALLERS,7
 83,Omega,7
 84,5star,7
-85,INFINITE,7
-86,Low Cortisol,7
-87,LFO 10,6
-88,Spirit Academy,6
-89,PURE,6
-90,Acend,6
-91,MAYBE,6
-92,Voca,6
-93,Johnny Speeds,6
-94,Lazer Cats,6
+85,Low Cortisol,7
+86,LFO 10,6
+87,Spirit Academy,6
+88,PURE,6
+89,Acend,6
+90,MAYBE,6
+91,Voca,6
+92,Johnny Speeds,6
+93,Lazer Cats,6
+94,INFINITE,6
 95,NEXVOID,6
 96,Hacha,5
-97,alienn academy,5
-98,Illyrians,5
-99,Noir Verse,5
-100,OG,5
-101,Balkan Outlaws,5
-102,Galaxy,5
-103,Lunacy,5
-104,Marsborne,5
-105,RBLS,5
-106,XMETA,5
-107,LAG,5
-108,Avengers,5
-109,ASTRAL,5
-110,ex-INOX,5
-111,DONSTU,5
-112,Procyon,5
-113,ex-RUSTEC,5
-114,NT,5
-115,The Last Resort,5
-116,Leo,5
-117,Spectre,4
-118,MOUZ NXT,4
+97,Illyrians,5
+98,Noir Verse,5
+99,Galaxy,5
+100,Lunacy,5
+101,Marsborne,5
+102,Balkan Outlaws,5
+103,RBLS,5
+104,XMETA,5
+105,LAG,5
+106,Avengers,5
+107,ASTRAL,5
+108,ex-INOX,5
+109,DONSTU,5
+110,Procyon,5
+111,ex-RUSTEC,5
+112,The Last Resort,5
+113,Leo,5
+114,NT,4
+115,Spectre,4
+116,WW,4
+117,MOUZ NXT,4
+118,XEPT,4
 119,Toobisie,4
 120,6yuBoJlbl,4
 121,ZOTIX,4
 122,ABT,4
 123,Abyssal,4
 124,The Huns,4
-125,WW,4
-126,Drama,4
-127,VP.Prodigy,4
-128,Turma do Pagode,4
-129,megoshort,4
-130,Off Chops,3
-131,AXORFY,3
-132,mellren,3
-133,Fire Flux,3
-134,DETONATE,3
-135,MASONIC,3
-136,Honvéd,3
-137,SAW Youngsters,3
-138,Rooster,3
-139,Glitch,3
-140,regain,3
-141,TrafficPills,3
-142,Lavked,3
-143,Lilmix,3
-144,QUAZAR,3
-145,ex-ENCE,3
-146,Saint Sinners,3
-147,IC Prospect,3
-148,B8 Academy,3
-149,PsychoFace,3
-150,Ryvex,3
-151,Elusive,3
-152,REVENIX,3
-153,Revise,2
-154,Orda,2
-155,NAVI Junior,2
-156,RUSH,2
-157,GenOne,2
+125,Drama,4
+126,Fire Flux,4
+127,megoshort,4
+128,Off Chops,3
+129,Turma do Pagode,3
+130,AXORFY,3
+131,mellren,3
+132,DETONATE,3
+133,MASONIC,3
+134,Glitch,3
+135,Honvéd,3
+136,Morningstar,3
+137,VP.Prodigy,3
+138,SAW Youngsters,3
+139,Kaleido,3
+140,Rooster,3
+141,alienn academy,3
+142,regain,3
+143,Lavked,3
+144,TrafficPills,3
+145,Lilmix,3
+146,QUAZAR,3
+147,ex-ENCE,3
+148,Saint Sinners,3
+149,IC Prospect,3
+150,B8 Academy,3
+151,PsychoFace,3
+152,Elusive,3
+153,REVENIX,3
+154,Revise,2
+155,Ryvex,2
+156,Orda,2
+157,RUSH,2
 158,HAVU,2
-159,Kaleido,2
-160,Iowa Stormboar,2
-161,Ground Zero,2
-162,Walczaki,2
-163,XI,2
+159,Iowa Stormboar,2
+160,Ground Zero,2
+161,Walczaki,2
+162,XI,2
+163,DNK,2
 164,ALKA,2
-165,Without a Roof,2
-166,Prestige,2
-167,Morningstar,2
+165,NAVI Junior,2
+166,Without a Roof,2
+167,Prestige,2
 168,Vexar,2
 169,ARCRED,2
-170,Bushido Wildcats,2
-171,Rune Eaters,2
-172,Martians,2
-173,LVLT,2
-174,Grêmio,2
-175,RED Canids Academy,2
-176,KUUSAMO,2
-177,Young TigeRES,2
-178,Nas,2
-179,NuTorious,2
-180,benched gods,2
-181,QUINTESSÊNCIA,2
-182,MEIA NOITE,2
-183,your end,2
-184,BOJONG,2
-185,BORRACHEIROS,2
-186,LOS NINOS,2
-187,KZG,2
-188,Four Magic,1
-189,DNK,1
-190,LPH,1
-191,JUMBO,1
-192,Azuolas,1
-193,SemperFi,1
-194,Spirit HU,1
-195,Privateer,1
-196,Desi Boyz,1
-197,KODEX,1
-198,NorthForge,1
-199,Nordic Partners,1
-200,Misa,1
-201,FlyQuest RED,1
-202,Olympus,1
-203,Villainous,1
-204,FarmVille,1
-205,Fortress,1
-206,Chicken Coop,1
-207,BTH,1
-208,Aurora Young Blud,1
-209,Vitality Academy,1
-210,5dads,1
-211,SINQU,1
-212,Zetta,1
-213,BESTIA Academy,1
-214,DAMAJUANA,1
-215,Revenge,0
-216,Legion,0
-217,Spirit Academy Green,0
-218,NineFly,0
-219,Club 333,0
-220,Wanted Goons,0
-221,Addice,0
-222,EMPIRE,0
-223,EAC,0
+170,GenOne,2
+171,Bushido Wildcats,2
+172,Rune Eaters,2
+173,Martians,2
+174,LVLT,2
+175,Grêmio,2
+176,RED Canids Academy,2
+177,DEPO,2
+178,KUUSAMO,2
+179,Young TigeRES,2
+180,Nas,2
+181,NuTorious,2
+182,benched gods,2
+183,QUINTESSÊNCIA,2
+184,MEIA NOITE,2
+185,your end,2
+186,BOJONG,2
+187,BORRACHEIROS,2
+188,LOS NINOS,2
+189,KZG,2
+190,Four Magic,1
+191,LPH,1
+192,JUMBO,1
+193,Azuolas,1
+194,SemperFi,1
+195,Spirit HU,1
+196,Privateer,1
+197,Desi Boyz,1
+198,KODEX,1
+199,NorthForge,1
+200,Nordic Partners,1
+201,Misa,1
+202,FlyQuest RED,1
+203,Olympus,1
+204,Villainous,1
+205,FarmVille,1
+206,Fortress,1
+207,Chicken Coop,1
+208,BTH,1
+209,Aurora Young Blud,1
+210,Vitality Academy,1
+211,5dads,1
+212,SINQU,1
+213,Zetta,1
+214,BESTIA Academy,1
+215,DAMAJUANA,1
+216,Revenge,0
+217,Legion,0
+218,Spirit Academy Green,0
+219,NineFly,0
+220,Club 333,0
+221,Wanted Goons,0
+222,Addice,0
+223,EMPIRE,0
+224,EAC,0
